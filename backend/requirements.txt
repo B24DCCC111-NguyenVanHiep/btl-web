@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+SQLAlchemy
+PyMySQL
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
